@@ -1,0 +1,2 @@
+# strona
+Prywatna strona http
